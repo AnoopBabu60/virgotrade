@@ -1,0 +1,36 @@
+{
+    "$schema": "https://www.schemastore.org/package.json",
+    "private": true,
+    "type": "module",
+    "scripts": {
+        "dev": "vite",
+        "build": "vite build"
+    },
+    "devDependencies": {
+        "@tailwindcss/forms": "^0.5.9",
+        "@vitejs/plugin-vue": "^5.0.0",
+        "autoprefixer": "^10.4.23",
+        "axios": "^1.7.0",
+        "laravel-vite-plugin": "^1.0.0",
+        "postcss": "^8.5.6",
+        "tailwindcss": "^3.4.19",
+        "vite": "^5.0.0"
+    },
+    "dependencies": {
+        "laravel-echo": "^1.16.0",
+        "pinia": "^2.1.7",
+        "pusher-js": "^8.4.0-rc2",
+        "vue": "^3.4.0",
+        "vue-router": "^4.3.0"
+    },
+    "name": "virgotrade",
+    "version": "1.0.0",
+    "description": "<p align=\"center\"><a href=\"https://laravel.com\" target=\"_blank\"><img src=\"https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg\" width=\"400\" alt=\"Laravel Logo\"></a></p>",
+    "main": "vite.config.js",
+    "directories": {
+        "test": "tests"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC"
+}
